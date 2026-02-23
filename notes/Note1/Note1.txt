@@ -1,0 +1,89 @@
+			CRIAR A ROOM DO JOGO - CONCLUÍDO
+			
+importar as sprites - FEITO
+fazer objetos com as sprites q precisam de objeto - FEITO
+colocar na room - FEITO
+
+			FAZENDO OS OBJETOS FUNCIONAREM - CONCLUÍDO
+			
+	RAQUETES - FEITO
+	
+fazer subir e descerem - FEITO
+fazer parar de subir e descer - FEITO
+colocar uma parede para elas n sairem do mapa - FEITO
+
+	BOLA - FEITO
+	
+colocar uma velocidade nela - FEITO
+fazer ela ir para qualquer direção - FEITO
+fazer ela quicar nas extremidades e nas raquetes - FEITO
+
+			POLIMENTO DA BOLA - CONCLUÍDO
+			
+fazendo com que se a bola quicar em qualquer objeto a velocidade dela aumente - FEITO
+fazendo a bola começar com a direção aleátoria mas com angulos certos (45, 135, 225, 315) - FEITO
+fazer com que quando a bola quicar em qualuer objeto emita um som -FEITO
+fazendo a bola esperar 1 segundo para começar - FEITO
+
+			IA DA RAQUETE - CONCLUÍDO
+			
+preciso de um modo de jogo de 1 jogador para fazer a ia funcionar - FEITO
+fazer com que os códigos para o modo de 2 jogadores parem de funcionar caso esteja no modo de 1 jogador - FEITO
+fazer a raquete acompanhar a bola - FEITO
+	criar uma variável da velocidade da bola - FEITO
+	aplicar a velocidade vertical da bola na raquete - FEITO
+definindo um limite na velocidade da IA - FEITO
+
+			GOL!!! - CONCLUÍDO
+			
+criar uma variável global para verificar os gols dos players - FEITO
+colocar um objeto na room para ser o gol - FEITO
+criar uma variável de controle para ver de quem é o gol - FEITO
+avisar para o objeto quem fez o gol - FEITO
+reiniciar quando fizer um ponto - FEITO
+	zerando a velocidade - FEITO
+	direção aleatória - FEITO
+	esperando 1 seg - FEITO
+	voltando para o meio da room - FEITO
+	
+			PONTOS - CONCLUÍDO
+			
+colocar um limite de pontos - FEITO
+criar um objeto para os pontos - FEITO
+mostrar os pontos para o p2 - FEITO
+se o p1 ou p2 fizer mais pontos doq o limite de pontos o jogo reinicia - FEITO
+
+
+			ROOM INICIAL - FEITO
+			
+criar a room inicial - FEITO
+colocar os objetos, assets e background na room - FEITO
+criar os botões - 
+	criar a sprite dos botões e colocar em um objeto - FEITO
+	adicionar o objeto na room - FEITO
+	quando o mouse passar por cima do botão quero q ele mude de imagem - FEITO
+	adicionar os textos dos botões - FEITO
+botão "jogar": quero q vá para a room do jogo quando eu clicar - FEITO
+botão "1 jogador": quero q ele mude o modo de jogo e tbm mude o texto para "2 jogadores" ou "1 jogador" quando eu clicar nele - FEITO
+
+			DIFICULDADE
+			
+criar variáveis globais para as dificuldades - FEITO
+criar um botão objeto para a dificuldade - FEITO
+quando eu passar o mouse por cima muda a imagem - FEITO
+quando eu tirar volta para a imagem normal - FEITO
+desenhar o texto no botão - FEITO
+mudar a dificuldade - FEITO
+se estiver no modo fácil a ia fica lenta e a bola para o lado dela fica mais rápida - FEITO
+se estiver no modo normal a ia fica em uma velocidade aceitável e a bola fica com velocidade igual para os dois lados - FEITO
+se estiver no modo difícil a ia fica rapida e a bola fica mais rapida para o lado do jogador - FEITO
+
+			ROOM FINAL
+			
+criar a room final - FEITO
+quando algum jogador fizer 3 pontos vai para essa room - FEITO
+na room vai ter a opção dele ir para room inicial, jogar de novo, ou sair do jogo - FEITO
+ 
+
+
+
